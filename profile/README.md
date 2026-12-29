@@ -14,9 +14,6 @@ Greetings! I've made my code private so that I can control who can copy it and t
 
 ## How it works:
 
-
-[short demo](https://youtu.be/ufj66W8g6j0)
-
 * 2 part system: backend API and frontend web extension
 * Web extension scrapes raw text from sites visited and checks for sensitive information before sending to backend API
 * Backend processes data and sends to NVIDIA/OPENAI API to process
