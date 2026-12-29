@@ -31,7 +31,7 @@ Greetings! I've made my code private so that I can control who can copy it and t
 5. Locally host an LLM so that we don't rely on a third party service
 6. Figure out a more precise, sustainable monetization plan
 7. Create a customer landing page
-8. Buy the domain (foilhat.ai) and host the webapp on it
+8. Buy a domain and host the webapp on it
 9. Obtain legal rights to code and write terms of service
 10. Artwork + advertising
 
