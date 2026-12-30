@@ -19,6 +19,7 @@ Greetings! I've made my code private so that I can control who can copy it and t
 * Backend processes data and sends to NVIDIA/OPENAI API to process
 * Backend receives a JSON containing disputed/supported claims and sends to web extension
 * Web extension alters HTML and CSS of website to display disputed claims and counter-sources
+Note: this process sucks. Once we get operations up again we're scrapping this.
 
 ## Public TODO:
 1. Create a more secure account system
